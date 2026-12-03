@@ -1,6 +1,6 @@
 ---
 layout: default
-title: tsp reference implementation migrating from OpenWallet to LFDT
+title: TSP reference implementation
 parent: Incubation
 grand_parent: Project Proposals
 ---
