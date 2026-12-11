@@ -7,6 +7,8 @@ grand_parent: Project Proposals
 
 **Approved by the Hyperledger TSC:** 2021-11-04 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/5))
 
+**Moved to an LF Decentralized Trust lab:** 2025-11-28 ([record](https://github.com/LF-Decentralized-Trust-labs/lf-decentralized-trust-labs.github.io/pull/346))
+
 # HIP Identifer
 Hyperledger Bevel (formerly Blockchain Automation Framework) HIP v0.1
 
