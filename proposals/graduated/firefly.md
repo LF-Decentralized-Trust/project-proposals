@@ -5,6 +5,8 @@ parent: Graduated
 grand_parent: Project Proposals
 ---
 
+**Graduation approved by the Hyperledger TOC:** 2023-09-21 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/11))
+
 # Hyperledger FireFly Graduation Proposal
 
 ## Abstract

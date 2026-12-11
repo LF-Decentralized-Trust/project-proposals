@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2025-10-23 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/41))
+
 # LFDT Paladin Incubating Project
 
 # Sponsor(s)

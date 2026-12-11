@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-05-28 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/51))
+
 # Sponsor(s)
 
 - Angelo De Caro <adc@zurich.ibm.com>

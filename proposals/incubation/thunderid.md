@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals  
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-10-20 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/62))
+
 ## ThunderID Project Proposal
 
 ThunderID, an open-source Identity and Access Management stack for humans, AI agents, and machines.

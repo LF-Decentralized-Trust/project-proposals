@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the Hyperledger TOC:** 2022-10-20 ([record](https://lf-hyperledger.atlassian.net/wiki/spaces/TSC/pages/21445431/2022+10+20+TOC+Meeting+Record))
+
 # Hyperledger AnonCreds Proposal
 
 ## Sponsor(s)

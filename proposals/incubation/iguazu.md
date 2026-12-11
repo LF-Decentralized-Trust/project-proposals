@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-07-16 ([record](https://lf-decentralized-trust.github.io/governance/meeting-minutes/2026/2026-07-16/))
+
 # Sponsor(s)
 
 - Sergii Grybniak, PhD [<sergii@waterfall.network>](mailto:sergii@waterfall.network)

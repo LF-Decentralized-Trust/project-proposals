@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-04-03 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/49))
+
 # Sponsor(s)
 Kanchan Kaur (kanchan.kaur@consensys.net) - LFDT TAC Member
 Rob Dawson (rob.dawson@consensys.net) - General Member, Governing Board

@@ -5,6 +5,8 @@ parent: Graduation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-05 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/64))
+
 # Sponsor(s)
 
 | Name | Organization | Email | Sub-project(s) |
