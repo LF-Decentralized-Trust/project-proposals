@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-10-01 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/59))
+
 # Project Identifier
 
 EUDIPLO Project Proposal v0.1

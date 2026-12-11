@@ -5,6 +5,8 @@ parent: Graduated
 grand_parent: Project Proposals
 ---
 
+**Graduation approved by the LF Decentralized Trust TAC:** 2025-08-21 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/30))
+
 # Overview
 
 The Hiero Project, launched in September 2024, is an open-source initiative hosted under the Linux Foundation Decentralized Trust.

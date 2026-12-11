@@ -5,6 +5,8 @@ parent: Graduated
 grand_parent: Project Proposals
 ---
 
+**Graduation approved by the Hyperledger TOC:** 2023-09-21 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/12))
+
 # Overview
 
 Hyperledger Cacti was [created in late 2022](https://www.hyperledger.org/blog/2022/11/07/introducing-hyperledger-cacti-a-multi-faceted-pluggable-interoperability-framework) as a merger of two mature projects:

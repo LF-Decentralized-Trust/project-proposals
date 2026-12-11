@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the Hyperledger TOC:** 2024-04-04 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/17))
+
 # HIP Identifier
 Hyperledger Identus v1.0 (was Open Enterprise Agent lab)
 

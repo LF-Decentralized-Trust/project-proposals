@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the Hyperledger TOC:** 2024-01-11 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/15))
+
 # HIP Identifier
 
 Hyperledger Web3j v1.0

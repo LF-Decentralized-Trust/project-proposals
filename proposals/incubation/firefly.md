@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the Hyperledger TSC:** 2021-09-23 ([record](https://lf-hyperledger.atlassian.net/wiki/spaces/TSC/pages/21443043/Move+Hyperledger+Lab+Firefly+into+a+Project+in+Incubation))
+
 # Hyperledger FireFly Proposal
 
 ## HIP Identifier

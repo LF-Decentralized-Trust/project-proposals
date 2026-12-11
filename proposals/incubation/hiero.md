@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the Hyperledger TOC:** 2024-08-22 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/20))
+
 # Sponsor(s)
 - Alex Popowycz (Hedera) [<a@hedera.com>](mailto:a@hedera.com)
 - Samson Goddy (Hedera) [<samson@hedera.com>](mailto:samson@hedera.com)

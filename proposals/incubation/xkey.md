@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the Hyperledger TOC:** 2024-06-20 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/18))
+
 # HIP Identifier
 Xkey HIP v0.1
 

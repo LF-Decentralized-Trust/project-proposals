@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-05 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/63))
+
 # Linux Foundation Decentralized Trust Inter-Blockchain Communication (IBC) Protocol Proposal
 
 # Sponsor(s)

@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-11-05 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/67))
+
 # Project Identifier
 
 Chaguar (formerly Hyperledger Fabric-X) Project Proposal

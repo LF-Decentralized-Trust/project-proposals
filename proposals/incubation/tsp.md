@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2026-12-03 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/78))
+
 # Sponsor(s)
 
 Wenjing Chu, Lead Maintainer (Futurewei Technologies, Inc.), [wchu@futurewei.com](wchu@futurewei.com), GitHub: [@wenjing](https://github.com/wenjing) 

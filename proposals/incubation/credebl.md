@@ -5,6 +5,8 @@ parent: Incubation
 grand_parent: Project Proposals
 ---
 
+**Approved by the LF Decentralized Trust TAC:** 2024-11-21 ([record](https://github.com/LF-Decentralized-Trust/project-proposals/pull/23))
+
 # CREDEBL Project Proposal
 
 ## CREDEBL
