@@ -22,3 +22,6 @@ exclude:
   - README.md
   - CODEOWNERS
   - vendor
+  # The blank proposal template is copied from GitHub, not read on the site;
+  # building it would list it among the proposals.
+  - proposals/0000-template.md
